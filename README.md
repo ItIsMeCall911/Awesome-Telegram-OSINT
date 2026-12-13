@@ -20,6 +20,7 @@
 ## [↑](#contents) Search Engines
 
 * [Intelligence X](https://intelx.io/tools?tab=telegram)
+* [UserSearch](https://usersearch.com/) - Public Telegram message search and user/channel lookups. Account required; the platform also integrates paid premium data sources.
 * [Telegram Search Engine](https://xtea.io/ts_en.html#gsc.tab=0)
 * [BUZZ.IM](https://search.buzz.im/)
 * [Lyzem](https://lyzem.com/)
