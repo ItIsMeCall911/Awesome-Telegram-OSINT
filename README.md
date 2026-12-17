@@ -26,6 +26,7 @@
 * [Telegram Chinese Search](http://www.sssoou.com/)
 * [名刀电报搜索](https://xtea.io/ts.html#gsc.tab=0)
 * [Telegra.ph Search Engine](https://telegcrack.com/)
+* [TeleFindr Global Search](https://telefindr.com/) - Multilingual Telegram channel, group & post search engine with fake-subscriber view-rate & title-rename history audit (`/check`).
 
 ## [↑](#contents) Directories And Catalogues
 * [TelegramDB](https://telegramdb.org/)
@@ -118,6 +119,7 @@
 * [Account Creation Date Bot](https://t.me/creationdatebot)
 * [Username History Bot](https://t.me/SangMataInfo_bot)
 * [MotherSearch (Telegram Search Engine Bot)](https://t.me/MotherSearchBot)
+* [TeleFindrBot (Search, Rename Audit & CA Tracer)](https://t.me/TeleFindrBot?start=src_osint)
 * [Inv-Link Creator Finder](https://t.me/LinkCreatorBot)
 
 ## [↑](#contents) Resources
