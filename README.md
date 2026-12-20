@@ -26,6 +26,7 @@
 * [Telegram Chinese Search](http://www.sssoou.com/)
 * [名刀电报搜索](https://xtea.io/ts.html#gsc.tab=0)
 * [Telegra.ph Search Engine](https://telegcrack.com/)
+* [QuSou](https://qusou.app/) - Chinese and global public Telegram channel and post search (286K+ channels/groups, 54M+ indexed posts); free, no login, SimHash deduplication, and an 18,270-row CC BY 4.0 open dataset.
 
 ## [↑](#contents) Directories And Catalogues
 * [TelegramDB](https://telegramdb.org/)
