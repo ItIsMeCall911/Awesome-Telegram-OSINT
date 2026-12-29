@@ -24,6 +24,7 @@
 * [BUZZ.IM](https://search.buzz.im/)
 * [Lyzem](https://lyzem.com/)
 * [Telegram Chinese Search](http://www.sssoou.com/)
+* [CloseTG Channels](https://channels.closetg.cc/) - No-login web search & Markdown/JSON API (`llms.txt`) across 98,000+ Chinese public Telegram channels and 7-day full-text messages
 * [名刀电报搜索](https://xtea.io/ts.html#gsc.tab=0)
 * [Telegra.ph Search Engine](https://telegcrack.com/)
 
